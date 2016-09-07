@@ -3,6 +3,11 @@
 * Onderzoek. methoden. **carlo**
 * Teaminrichting. als team **carlos**
 * Teaminrichting. als individu ín het team **carlos**
+* Tools. Drie creatieve technieken. **elske**
+* Tools. Creativiteit: HOE? ZO! **elske**
+* Tools. Creatief proces **fedde**
+* Prototyping. Storyboarding **simone**
+* Tools. Doelgroep kiezen & afbakenen **??**
 
 # Vraag
 [Hier de lijst met vragen](https://github.com/buimf/CMD-workshop-marktplaats/issues)

@@ -9,6 +9,8 @@
 * Prototyping. Storyboarding **simone**
 * Tools. Doelgroep kiezen & afbakenen **??**
 * Tools. Train je team **michiel**
+
+
 (parameters: minimum & maximum aantal deelnemers, tijdsduur vd workshop, individueel of per team)
 
 # Vraag

@@ -5,11 +5,13 @@
 * Onderzoek. methoden. **carlo**
 * Teaminrichting. als team **carlos**
 * Teaminrichting. als individu ín het team **carlos**
+* Teaminrichting. agile als way-of-life **michiel**
 * Tools. Drie creatieve technieken. **elske**
 * Tools. Creativiteit: HOE? ZO! **elske**
 * Tools. Creatief proces **fedde**
 * Tools. Doelgroep kiezen & afbakenen **??**
 * Tools. Train je team **michiel**
+* Tools. Pivot of alles weggooien en opnieuw beginnen? **michiel**
 * Prototyping. Storyboarding **simone**
 
 (parameters: minimum & maximum aantal deelnemers, tijdsduur vd workshop, individueel of per team, huiswerkeis)

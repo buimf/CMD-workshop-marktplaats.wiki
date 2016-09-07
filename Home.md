@@ -12,7 +12,7 @@
 * Tools. Train je team **michiel**
 * Prototyping. Storyboarding **simone**
 
-(parameters: minimum & maximum aantal deelnemers, tijdsduur vd workshop, individueel of per team)
+(parameters: minimum & maximum aantal deelnemers, tijdsduur vd workshop, individueel of per team, huiswerkeis)
 
 # Vraag
 [Hier de lijst met vragen](https://github.com/buimf/CMD-workshop-marktplaats/issues)

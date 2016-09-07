@@ -8,6 +8,7 @@
 * Tools. Creatief proces **fedde**
 * Prototyping. Storyboarding **simone**
 * Tools. Doelgroep kiezen & afbakenen **??**
+* Tools. Train je team **michiel**
 
 # Vraag
 [Hier de lijst met vragen](https://github.com/buimf/CMD-workshop-marktplaats/issues)

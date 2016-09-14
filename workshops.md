@@ -1,0 +1,2 @@
+# Wat is een workshop?
+Een workshop is een sessie met een docent en studenten over een specifiek onderwerp. Het is kort (maximaal 2 uur) en wordt meerdere keren per periode gegeven. Er zijn twee momenten voor een workshop: maandagmiddag tussen 13:00 en 15:00 en woensdagmiddag tussen 13:00 en 15:00

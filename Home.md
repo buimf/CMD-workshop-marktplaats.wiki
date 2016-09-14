@@ -28,7 +28,6 @@
 * Tools || [pivot of alles weggooien?](https://github.com/buimf/CMD-workshop-marktplaats/wiki/pivot%20of%20alles%20weggooien%3F), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **wo**
 * Tools || [storyboarding](https://github.com/buimf/CMD-workshop-marktplaats/wiki/storyboarding), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **ma**
 * Tools || [storyboarding](https://github.com/buimf/CMD-workshop-marktplaats/wiki/storyboarding), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **wo**
-(parameters: minimum & maximum aantal deelnemers, tijdsduur vd workshop, individueel of per team, huiswerkeis)
 
 # Vraag
 [Hier de lijst met vragen](https://github.com/buimf/CMD-workshop-marktplaats/issues)

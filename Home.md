@@ -1,4 +1,4 @@
-# Aanbod workshops
+# Aanbod [workshops](https://github.com/buimf/CMD-workshop-marktplaats/wiki/workshops)
 ## [Inschrijven met dit formulier](https://docs.google.com/forms/d/e/1FAIpQLSchvY0XSzYPk0QW7kfsTSGOo80ScWBpO9Xme8KOqKKBVMaIMg/viewform)
 * HALP || [doe ik het goed zo?](https://github.com/buimf/CMD-workshop-marktplaats/wiki/doe%20ik%20het%20goed%20zo%3F), door [Elske](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Elske) (min.5), **ma**
 * HALP || [doe ik het goed zo?](https://github.com/buimf/CMD-workshop-marktplaats/wiki/doe%20ik%20het%20goed%20zo%3F), door [Elske](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Elske) (min.5), **wo**

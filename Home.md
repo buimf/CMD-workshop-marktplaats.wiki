@@ -37,5 +37,7 @@
 # Vraag
 [Hier de lijst met vragen](https://github.com/buimf/CMD-workshop-marktplaats/issues)
 ## soorten vragen:
-* "Wat betekent dit woord"? Geef aan hoe je het hebt gehoord (context), wat je zelf (of je teamgenoten) denkt dat het betekent.
-* "Ik wil meer weten van..." Geef aan waar je mee bezig bent en wat je erna wil doen.
+* "Wat betekent dit woord:..."? Geef aan hoe je het hebt gehoord (context), wat je zelf (of je teamgenoten) denkt dat het betekent.
+* "doe mij een workshop over..." Geef aan waar je mee bezig bent en wat je erna wil doen.
+*  "ik wil zelf een workshop geven" Ja, graag: als student kun je ook een workshop geven.
+* "HALP!" voor alles wat hier nog niet gedekt is.

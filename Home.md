@@ -8,10 +8,10 @@
 * Onderzoek || [wat is dat](https://github.com/buimf/CMD-workshop-marktplaats/wiki/wat%20is%20dat), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **wo**
 * Teaminrichting || [agile as a lifestyle](https://github.com/buimf/CMD-workshop-marktplaats/wiki/agile%20as%20a%20lifestyle), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **ma**
 * Teaminrichting || [agile as a lifestyle](https://github.com/buimf/CMD-workshop-marktplaats/wiki/agile%20as%20a%20lifestyle), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **wo**
-* Teaminrichting || [als individu in een team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20individu%20in%20een%20team), door [Carlos](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Carlos) (min.5), **ma**
-* Teaminrichting || [als individu in een team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20individu%20in%20een%20team), door [Carlos](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Carlos) (min.5), **wo**
-* Teaminrichting || [als team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20team), door [Carlos](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Carlos) (min.5), **ma**
-* Teaminrichting || [als team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20team), door [Carlos](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Carlos) (min.5), **wo**
+* Teaminrichting || [als individu in een team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20individu%20in%20een%20team), door [??](https://github.com/buimf/CMD-workshop-marktplaats/wiki/%3F%3F) (min.5), **ma**
+* Teaminrichting || [als individu in een team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20individu%20in%20een%20team), door [??](https://github.com/buimf/CMD-workshop-marktplaats/wiki/%3F%3F) (min.5), **wo**
+* Teaminrichting || [als team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20team), door [??](https://github.com/buimf/CMD-workshop-marktplaats/wiki/%3F%3F) (min.5), **ma**
+* Teaminrichting || [als team](https://github.com/buimf/CMD-workshop-marktplaats/wiki/als%20team), door [??](https://github.com/buimf/CMD-workshop-marktplaats/wiki/%3F%3F) (min.5), **wo**
 * Tools || [advanced planning](https://github.com/buimf/CMD-workshop-marktplaats/wiki/advanced%20planning), door [??](https://github.com/buimf/CMD-workshop-marktplaats/wiki/%3F%3F) (min.5), **ma**
 * Tools || [advanced planning](https://github.com/buimf/CMD-workshop-marktplaats/wiki/advanced%20planning), door [??](https://github.com/buimf/CMD-workshop-marktplaats/wiki/%3F%3F) (min.5), **wo**
 * Tools || [intro creatieve technieken](https://github.com/buimf/CMD-workshop-marktplaats/wiki/intro%20creatieve%20technieken), door [Elske](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Elske) (min.5), **ma**

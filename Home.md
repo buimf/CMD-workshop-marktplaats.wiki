@@ -1,5 +1,5 @@
 # Aanbod [workshops](https://github.com/buimf/CMD-workshop-marktplaats/wiki/workshops)
-## [Inschrijven met dit formulier](https://docs.google.com/forms/d/e/1FAIpQLSchvY0XSzYPk0QW7kfsTSGOo80ScWBpO9Xme8KOqKKBVMaIMg/viewform)
+## >> [Inschrijven (alle workshops) met dit formulier](https://docs.google.com/forms/d/e/1FAIpQLSchvY0XSzYPk0QW7kfsTSGOo80ScWBpO9Xme8KOqKKBVMaIMg/viewform) <<
 * Onderzoek || [methoden](https://github.com/buimf/CMD-workshop-marktplaats/wiki/methoden), door [Carlo](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Carlo) (min.5), **ma**
 * Onderzoek || [methoden](https://github.com/buimf/CMD-workshop-marktplaats/wiki/methoden), door [Carlo](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Carlo) (min.5), **wo**
 * Onderzoek || [persona's](https://github.com/buimf/CMD-workshop-marktplaats/wiki/persona's), door [??](https://github.com/buimf/CMD-workshop-marktplaats/wiki/%3F%3F) (min.5), **ma**

@@ -1,0 +1,1 @@
+In deze workshop maak je kennis met een creatieve manier van plannen. Deze manier kan je inzetten bij (grote) projecten waarbij heterogene groepen samenwerken.

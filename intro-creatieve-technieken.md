@@ -1,0 +1,1 @@
+Deze workshop behandelt twee creatieve technieken namelijk Brainstormen (divergeren) en COCD-box (convergeren). Om goed te worden in creatief denken zal je creatieve technieken en uitstel van oordeel moeten oefenen.

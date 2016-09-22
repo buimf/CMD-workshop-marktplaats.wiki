@@ -1,1 +1,1 @@
-Deze workshop gaat over de inhoud van het boek Creativiteit Hoe? Zo! Er is theorie, er zijn oefeningen opgenomen en eigen presentaties daarvan. Je maakt kennis met verschillende creatieve technieken en begrijpt hoe het boek is opgezet.
+Deze workshop gaat over de inhoud van het boek Creativiteit Hoe? Zo! Er is theorie, er zijn oefeningen opgenomen en eigen presentaties daarvan. Je maakt kennis met verschillende creatieve technieken en begrijpt hoe het boek is opgezet. 

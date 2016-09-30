@@ -1,0 +1,1 @@
+Onze peetcoaches Guy en Daphne geven een inkijken hoe zij hun portfolio hebben vormgegeven. Ze willen je op weg helpen je leerdossier zo vorm te geven dat het onmiskenbaar van jou is. Ze laten zien hoe je je werk digitaal kunt presenteren.

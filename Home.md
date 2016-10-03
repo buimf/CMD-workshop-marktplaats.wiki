@@ -2,7 +2,7 @@
 ## >> [Inschrijven (alle workshops) met dit formulier](https://docs.google.com/forms/d/e/1FAIpQLSchvY0XSzYPk0QW7kfsTSGOo80ScWBpO9Xme8KOqKKBVMaIMg/viewform) <<
 
 ## Workshops week 6
-* Professionaliteit || [Leerdossier:identiteit](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Leerdossier%3Aidentiteit), door [Guy, Daphne (pc)](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Guy%2C%20Daphne%20(pc)) (min.5), **Wo**
+* Professionaliteit || [Leerdossier:identiteit](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Leerdossier:-vormgeving-van-je-identiteit-(woensdag-5-oktober)), door [Guy, Daphne (pc)](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Guy%2C%20Daphne%20(pc)) (min.5), **Wo**
 * Professionaliteit || [Uitstelgedrag](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Uitstelgedrag), door [Elbert](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Elbert) (min.5), **Wo**
 * Professionaliteit || [Pomodoro: microplannen & uitstelpreventie](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Pomodoro%3A%20microplannen%20%26%20uitstelpreventie), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **Ma (14:00)**
 

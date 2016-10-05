@@ -7,7 +7,7 @@ Presenteren alsof je in de lift staat met je (mogelijke) klant. Hoe kun je in ee
 # Onderwerpen
 * Soorten presentaties
 * Presenteren als dialoog
-* Succesvol presenteren begint bij jezelf
+* Succesvol presenteren begint bij jezelf: een "goede" presentatie?
 * Overtuigen en verkopen
 * Haiku en NLP
 * Effectief oefenen en testen

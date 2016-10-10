@@ -3,6 +3,8 @@
 * creatieve technieken
 * project technieken
 * science & technology
+* [Requirements Engineering](https://www.ireb.org/cpre/basics/)
+* [Scrum](https://www.scrumalliance.org/certifications/practitioners/certified-scrummaster-csm)
 
 # Heeft gewerkt voor/bij
 * SGI

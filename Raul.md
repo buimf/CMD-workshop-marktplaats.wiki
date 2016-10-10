@@ -1,7 +1,7 @@
 (Raul Martinez-Orozco)
 
 # Kennis & ervaring
-Visual Communication design, information design, design theory, begeleiding, multiculturele omgevingen. Werkzaam als ontwerper sinds 1996 in Mexico, Canada en Nederland.
+Ontwerper sinds 1996 (Mexico-Canada-Nederland). Visual Communication design, information design, design theory, begeleiding, filosoferen, multiculturele omgevingen, games, sci-fi en Formula 1.
 
 # Visie 
 

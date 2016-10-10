@@ -10,3 +10,4 @@ Het bevorderen van design als denkproces en niet alleen als esthetische vaardigh
 # Contact
 * Docentenkamer 2e. of 3e. verdieping
 * HRO mail: marrd@hr.nl
+* [Linked In](http://nl.linkedin.com/in/raulmtz/)

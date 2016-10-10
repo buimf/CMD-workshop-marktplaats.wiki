@@ -13,7 +13,14 @@ Presenteren alsof je in de lift staat met je (mogelijke) klant. Hoe kun je in ee
 * Effectief oefenen en testen
 
 # Materialen
-* (nog te vullen) soorten presentaties
+  * ABC: Attention, benefit, credibility
+  * 6W: Wat, Waarom, Wanneer, Wie, Welke, Hoe
+  * OPO: Oplossing probleem oplossing
+  * AIDA:  Attention Interest Desire Action 
+  * SEXI: State Explain Ilustrate
+  * SIR: Situation Impact Resolution  
+  * VHT: Verleden, Heden Toekomst 
+  * PCO: Probleem consequentie Oplossing
 * elevator pitch hoofdstuk in "sketching user experiences, the workbook"
 
 # Vervolg

@@ -1,3 +1,5 @@
+(Raul Martinez-Orozco)
+
 # Kennis & ervaring
 Visual Communication design, information design, design theory, begeleiding, multiculturele omgevingen.
 

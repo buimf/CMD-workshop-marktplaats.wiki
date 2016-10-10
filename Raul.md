@@ -10,4 +10,4 @@ Het bevorderen van design als denkproces en niet alleen als esthetische vaardigh
 # Contact
 * Docentenkamer 2e verdieping
 * marrd@hr.nl
-* [Linked-in / raulmtz](https//nl.linkedin.com/in/raulmtz)
+* [Linked-in:](https//nl.linkedin.com/in/raulmtz)

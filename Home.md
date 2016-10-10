@@ -5,7 +5,7 @@
 * Professionaliteit || [Presenteren: pitchen](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Presenteren%3A%20pitchen), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **wo**
 * Information Design || [Kleurgebruik](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Kleurgebruik), door [Raul](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Raul) (min.5), **wo**
 * Information Design || [Typografie](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Typografie), door [Raul](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Raul) (min.5), **wo**
-* Tools || [Filmtechnieken](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Filmtechnieken), door [Martijn](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Martijn) (min.5), **nnb; schrijf je in om interesse aan te geven**
+* Tools || [Filmtechnieken](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Filmtechnieken), door [Martijn](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Martijn) (min.5), **wo**
 
 ## Workshops week 6
 * Professionaliteit || [Leerdossier:identiteit](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Leerdossier:-vormgeving-van-je-identiteit-(woensdag-5-oktober)), door [Guy, Daphne (pc)](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Guy%2C%20Daphne%20(pc)) (min.5), **Wo**

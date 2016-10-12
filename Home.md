@@ -1,6 +1,9 @@
 # Aanbod [workshops](https://github.com/buimf/CMD-workshop-marktplaats/wiki/workshops)
 ## >> [Inschrijven (alle workshops) met dit formulier](https://docs.google.com/forms/d/e/1FAIpQLSchvY0XSzYPk0QW7kfsTSGOo80ScWBpO9Xme8KOqKKBVMaIMg/viewform) <<
 
+## workshops week 8
+* Professionaliteit || [Conflicthantering](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Conflicthantering), door [Elbert](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Elbert) (min.5), **ma-ochtend**
+
 ## Workshops week 7
 * Professionaliteit || [Presenteren: pitchen](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Presenteren%3A%20pitchen), door [Michiel](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Michiel) (min.5), **wo**
 * Information Design || [Kleurgebruik](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Kleurgebruik), door [Raul](https://github.com/buimf/CMD-workshop-marktplaats/wiki/Raul) (min.5), **wo**
